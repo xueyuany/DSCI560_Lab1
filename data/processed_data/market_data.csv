@@ -1,9 +1,6 @@
-marketCard_symbol,marketCard_stockPosition,marketCard_changePct
-Create,your,own
-EUR,BONDS,PRE-MKT
-European,stocks,finish
-European,stocks,finish
-Market,Movers,US
-US,EUR,ASIA
-S&P,NASDAQ,DOW
-Sean,Conlon,","
+symbol,stock_position,change_pct
+ASX 200*,"8,858.70",-0.51%
+NIKKEI*,"53,412.88",-0.97%
+NIFTY 50*,"25,694.35",UNCH
+HSI*,"26,563.09",-1.05%
+SHANGHAI*,"4,107.367",+0.13%
